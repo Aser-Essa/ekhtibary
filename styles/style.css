@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+input[type="checkbox"].question-checkbox,
+input[type="checkbox"].matching-checkbox,
+input[type="checkbox"].tf-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #039d8f;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+input[type="checkbox"].question-checkbox:checked,
+input[type="checkbox"].matching-checkbox:checked,
+input[type="checkbox"].tf-checkbox:checked {
+  background-color: transparent;
+}
+
+input[type="checkbox"].question-checkbox:checked::after,
+input[type="checkbox"].matching-checkbox:checked::after,
+input[type="checkbox"].tf-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  background-color: #039d8f;
+  border-radius: 50%;
+}
+
+/* شكّل الـ checkbox الخارجي (Image Choice) */
+input[type="checkbox"].image-row-cb {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #039d8f; /* نفس اللون اللي انت اخترته */
+  border-radius: 50%; /* يخليه دايرة */
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+  background: transparent;
+}
+
+/* لما يتعلم */
+input[type="checkbox"].image-row-cb:checked::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 10px;
+  height: 10px;
+  background-color: #039d8f;
+  border-radius: 50%; /* نقطة صغيرة جوا الدايرة */
+}

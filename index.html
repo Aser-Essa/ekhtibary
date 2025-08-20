@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محرر الأسئلة - اختباري</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/output.css" />
+    <link rel="stylesheet" href="/styles/all.min.css" />
+  </head>
+
+  <body class="bg-gray-100 min-h-screen font-medium">
+    <header class="bg-white shadow-sm border-b pb-2 pt-3 font-medium">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="flex justify-between items-center">
+          <div class="flex items-center">
+            <div class="flex items-center w-[130px]">
+              <img src="/images/header-logo.svg" width="130" />
+            </div>
+
+            <div class="flex-1 max-w-[250px] mx-8">
+              <div
+                class="relative flex gap-2 items-center border border-gray-400 px-4 py-2 pl-10 rounded-lg focus:ring-2"
+              >
+                <button class="text-secoud">
+                  <i class="fa-solid fa-magnifying-glass fa-fw"></i>
+                </button>
+                <input
+                  type="text"
+                  placeholder="ابحث عن أي شي من هنا..."
+                  class="w-full border-none placeholder:text-sm ring-0 placeholder:text-secoud placeholder:font-medium outline-none"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- User Menu -->
+          <div class="flex items-center space-x-12 space-x-reverse">
+            <div class="relative">
+              <button
+                class="text-gray-500 flex items-center gap-2 hover:text-gray-700"
+              >
+                <i class="fa-solid fa-gear"></i>
+                <span class="text-sm">الإعدادات</span>
+              </button>
+            </div>
+            <div class="relative">
+              <button
+                class="text-gray-500 flex items-center gap-2 hover:text-gray-700"
+              >
+                <i class="fa-solid fa-bell"></i>
+                <span class="text-sm">الإشعارات</span>
+                <div
+                  class="px-3 py-1 rounded-full bg-red-100 text-xs font-semibold text-red-500"
+                >
+                  9
+                </div>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-6">
+              <div class="flex items-center gap-2">
+                <div
+                  class="w-12 relative bg-yellow-400 h-12 bg-secondary rounded-full flex items-center justify-center text-lg text-white font-medium"
+                >
+                  ع
+                  <span
+                    class="w-4 h-4 border-2 border-white bg-green-500 absolute rounded-full bottom-0 left-0"
+                  ></span>
+                </div>
+                <div>
+                  <p class="mr-2 text-black font-normal">أ.عبدالرحمن اللقي</p>
+                  <p class="mr-2 text-sm text-secoud font-normal">
+                    j.fake@email.com
+                  </p>
+                </div>
+              </div>
+
+              <button class="text-gray-400 mr-1">
+                <i class="fa-solid fa-angle-down"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-6xl space-y-16 mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="relative mb-8 flex items-center justify-between">
+        <p class="text-2xl font-black text-gray-900">
+          اختبار نصفي اول متوسط . لغة عربية . الفصل الثاني
+        </p>
+
+        <div class="flex space-x-4 font-medium space-x-reverse">
+          <button
+            class="px-4 py-2 flex items-center gap-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <p>مشاركة</p>
+          </button>
+
+          <button
+            class="px-4 py-2 flex items-center gap-2 bg-gray-200 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors"
+          >
+            <i class="fa-solid fa-download"></i>
+            <p>تحميل</p>
+          </button>
+
+          <button
+            class="px-6 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors"
+          >
+            نموذج الإجابة
+          </button>
+        </div>
+        <div
+          class="h-[1px] bg-gray-200 w-screen absolute -bottom-7 left-1/2 -translate-x-1/2"
+        ></div>
+      </div>
+
+      <div class="space-y-5">
+        <div
+          class="bg-[#f3faf7] shadow-md rounded-xl border-2 border-[#c0f0d5] p-6"
+        >
+          <div class="flex items-center justify-between">
+            <div class="text-center">
+              <div class="flex items-center justify-center mb-2">
+                <span class="text-3xl">🎉</span>
+                <span class="text-lg font-bold text-gray-900 mr-2">
+                  تم إنشاء الاختبار بنجاح !
+                </span>
+              </div>
+            </div>
+            <div class="flex space-x-8 space-x-reverse">
+              <div
+                class="flex items-center gap-3 border border-green-400 rounded-lg px-4 py-2 bg-white shadow-sm"
+              >
+                <div class="flex items-center gap-1">
+                  <img
+                    src="https://img.icons8.com/color/32/coins.png"
+                    class="w-6 h-6"
+                    alt="coins"
+                  />
+                  <span class="text-gray-700">التكلفة</span>
+                </div>
+                <span class="text-green-600 font-bold">15 نقطة</span>
+              </div>
+              <div
+                class="flex items-center gap-3 border border-green-400 rounded-lg px-4 py-2 bg-white shadow-sm"
+              >
+                <div class="flex items-center gap-1">
+                  <img
+                    src="https://img.icons8.com/color/32/coins.png"
+                    class="w-6 h-6"
+                    alt="coins"
+                  />
+                  <span class="text-gray-700">نقاطي</span>
+                </div>
+                <span class="text-green-600 font-bold">17</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Charging Info -->
+        <div
+          class="bg-gradient-to-r flex items-center justify-between from-yellow-50 to-orange-50 p-4 rounded-lg"
+        >
+          <div class="flex items-center">
+            <span class="text-white text-xs p-1 rounded-full bg-yellow-500 ml-3"
+              ><i class="fa-solid fa-exclamation"></i
+            ></span>
+            <p class="text-yellow-800 font-semibold text-sm">
+              سيتم خصم 5 نقاط عند حفظ التعديلات لتوليد النسخة الجديدة.
+            </p>
+          </div>
+          <p class="font-bold text-yellow-800 underline cursor-pointer">
+            شحن النقاط
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="border-b rounded-lg mb-8 shadow-md bg-[#e5e7eb] border-gray-200 flex items-center justify-between px-4 py-6"
+      >
+        <div class="flex items-center gap-3">
+          <h2 class="text-xl font-semibold text-gray-900">
+            مقاسات ورقة الإختبار
+          </h2>
+          <div
+            class="text-[#006061] font-medium border-2 border-[#c0f0d5] bg-white px-4 py-2 rounded-full"
+          >
+            يعرض في (2) ورقة
+          </div>
+        </div>
+
+        <div class="flex space-x-4 space-x-reverse font-medium text-lg">
+          <button
+            id="large-btn"
+            class="px-4 py-2 text-gray-600 rounded-lg hover:text-gray-900 transition-colors"
+          >
+            مقياس كبير
+          </button>
+          <button
+            id="small-btn"
+            class="px-4 py-2 bg-primary text-white rounded-lg hover:text-gray-900 transition-colors"
+          >
+            مقياس صغير
+          </button>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">
+              السؤال الاول: اختر الاجابة الصحيحة
+            </p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <table class="w-full border-2 font-medium border-black bg-white">
+            <tbody class="questionTable"></tbody>
+          </table>
+          <div class="mt-4 text-center">
+            <button
+              class="addQuestionBtn px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/80"
+            >
+              + إضافة سؤال
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">السؤال الثاني: القطعة</p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <div class="">
+            <p class="border-2 border-black px-4 py-2">
+              اقرا القطعه وأجب عما ياتي:
+            </p>
+            <div class="border-2 border-t-0 p-4 border-black">
+              <textarea
+                id="reading-text"
+                class="w-full h-full min-h-[300px] resize-none border-none outline-none"
+                placeholder="ادخل قطعه القراءة"
+              ></textarea>
+            </div>
+          </div>
+
+          <table class="w-full border-2 mt-5 font-medium border-black bg-white">
+            <tbody class="questionTable"></tbody>
+          </table>
+          <div class="mt-4 text-center">
+            <button
+              class="addQuestionBtn px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/80"
+            >
+              + إضافة سؤال
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">السؤال الثالث: سؤال مزاوجة</p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <table
+            class="w-full border-2 border-black bg-[#f7f7f7] font-medium text-center mt-4 matchingTable"
+          >
+            <thead>
+              <tr>
+                <th colspan="10" class="text-start p-3 border-b-2 border-black">
+                  صل بين العبارات في المجموعة (أ) بما يناسبها من المجموعة (ب):
+                </th>
+              </tr>
+              <tr>
+                <td class="border-2 border-black py-3 px-4 w-3">أ</td>
+                <td class="border-2 border-black p-2">المجموعة (أ)</td>
+                <td class="w-1/4"></td>
+                <td class="border-2 border-black py-3 px-4 w-3">ب</td>
+                <td class="border-2 border-black p-2">المجموعة (ب)</td>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+
+          <div class="mt-4 text-center">
+            <button
+              class="addQuestionBtn px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/80"
+            >
+              + إضافة سؤال
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">السؤال الرابع: أرسم بخط النسخ</p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <div class="border-2 border-black bg-[#f7f7f7]">
+            <div
+              class="border-b-2 border-black p-3 mb-3 font-semibold text-right"
+            >
+              السؤال الرابع: أرسم بخط النسخ
+            </div>
+            <p
+              class="sentence text-center text-[36px] px-10 font-semibold pt-4 pb-12 font-arabic"
+            >
+              أدخل الجملة هنا
+            </p>
+
+            <div class="space-y-8 pb-12 px-10">
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">السؤال الخامس: صح أو خطأ</p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <table
+            class="trueFalseTable w-full border-2 border-black font-medium bg-white"
+          >
+            <tbody></tbody>
+          </table>
+
+          <div class="mt-4 text-center">
+            <button
+              class="addQuestionBtn px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/80"
+            >
+              + إضافة عبارة
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">السؤال السادس: إملاء</p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <div class="border-2 border-black bg-[#f7f7f7]">
+            <div class="border-b-2 border-black p-3 font-semibold text-right">
+              السؤال السادس: أكتب ما يملي عليك
+            </div>
+
+            <div class="space-y-8 px-10 py-8">
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+              <div class="border-t-2 border-gray-300"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-container rounded-lg overflow-hidden">
+        <div class="bg-gray-200 flex items-center p-4 justify-between">
+          <div class="flex items-center gap-5">
+            <div
+              class="w-10 h-10 rounded-md bg-gray-300 cursor-pointer flex items-center justify-center text-gray-500"
+            >
+              <i class="fa-solid fa-grip"></i>
+            </div>
+            <p class="font-medium text-xl">
+              السؤال السابع: اختر الإجابة الصحيحة
+            </p>
+          </div>
+          <button
+            class="editBtn flex items-center gap-3 px-4 py-2 bg-primary hover:bg-primary/90 font-medium text-white rounded-lg"
+          >
+            <i class="fa-solid fa-pen text-xs"></i>
+            <p>تعديل</p>
+          </button>
+        </div>
+
+        <div class="py-10 px-14 bg-white">
+          <table
+            class="w-full border-2 font-medium border-black bg-white imageChoiceTable"
+          >
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+
+          <div class="mt-4 text-center">
+            <button
+              class="addQuestionBtn px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/80"
+            >
+              + إضافة سؤال
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
